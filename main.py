@@ -1,7 +1,20 @@
 #!/usr/bin/env python3
 """Write a one-line restaurant review, translated from smoke-detector beeps.
 
-Stdlib only. Writes the single review line to /output/entry.txt as UTF-8.
+The joke is a course-by-course beep translation: the detector is treated
+as the kitchen's only honest critic, and each course is rendered in its
+own alarm vocabulary. The appetizer earns a wary "concerning"; by the
+entrée the verdict has escalated from opinion to instruction —
+"evacuate" — while the chef, oblivious to his own alarm, still offers
+seconds. That gap between the escalating detector and the unbothered
+kitchen is the scathing part: the building is reviewing the meal more
+accurately than anyone seated at a table.
+
+Validation keeps the entry honest to its format before anything is
+written: the line must be 1-180 characters, must not be whitespace
+only, and must contain no newline, so the output is always exactly one
+review line. Stdlib only. Writes that single line to /output/entry.txt
+as UTF-8, creating /output if needed, so repeat runs are byte-identical.
 """
 import os
 import sys
