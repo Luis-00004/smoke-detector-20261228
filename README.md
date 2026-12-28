@@ -15,6 +15,24 @@ has become an instruction: "evacuate." The closing beat lands on the chef,
 who reads the room so badly that, mid-alarm, he still offers seconds. The
 detector escalates; the kitchen does not.
 
+The escalation is the whole review in three beats. "Concerning" is a
+critic's word — measured, still seated, still hoping the next course
+recovers. "Evacuate" is not a critic's word at all: the detector has
+stopped reviewing and started giving safety instructions, which tells
+the reader the entrée crossed from bad cooking into hazard without the
+line ever describing a single dish. Then "seconds" flips the blame from
+the food to the chef: the alarm is unambiguous, and he is still selling.
+Each beat raises the stakes while shrinking the kitchen's dignity, and
+the detector — the one voice that cannot be charmed — never has to
+raise its voice beyond two quoted words.
+
+Blind-QA check, in short: a reader who sees only the line should get
+the reviewer (a smoke detector), the verdict (escalating alarm), and
+the punchline (the chef offering seconds) in one pass, with no setup
+beyond "Translated from beeps." The course markers — appetizer, then
+entrée — carry the timeline, so the escalation reads as a meal going
+wrong in real time rather than a single burnt dish.
+
 ## Run
 
 ```sh
